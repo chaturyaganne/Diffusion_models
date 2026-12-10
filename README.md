@@ -13,6 +13,6 @@ This notebook compares MSE and L1 training with standard and reduced reverse noi
 
 Part 1 selects the lowest mean forward KL on the fixed 40 × 40 histogram. JS is a secondary check. The target histogram is calculated from the Gaussian mixture. The noise floor compares it against 200 independent samples of the same size. L1 with standard sampling had the lowest KL and JS. MSE with standard sampling gave the closest estimate of the 10% rare mode.
 
-Part 2 measures retention with average mode population error over classes 1–7. With the saved settings, 50% replay kept that error closest to the pretrained baseline. Part 2 mode fractions are conditional on inliers, and the uncertainty reflects a single pretrained checkpoint. See [the two-page report](report.pdf) for results and limitations.
+Part 2 measures retention with average mode population error over classes 1–7. With the saved settings, 50% replay kept that error closest to the pretrained baseline. Part 2 mode fractions are conditional on inliers, and the uncertainty reflects a single pretrained checkpoint. See [the two-page report](report_revised.pdf) for results and limitations.
 
 
